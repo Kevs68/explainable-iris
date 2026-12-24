@@ -1,0 +1,36 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+
+# Virtual envoriments
+.venv/
+venv/
+.venv314/
+venv314/
+env/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# VS Code
+.vscode/
+
+# Enviroment Variables
+.env
+
+# MLflow
+mlruns/
+
+# Large model files
+*.pt
+*.pth
+*.onnx
+*.safetensors
+
+# Python cache
+.pytest_cache/
+
+# OS files
+.DS_Store
+Thumbs.db

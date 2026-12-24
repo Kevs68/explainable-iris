@@ -1,0 +1,121 @@
+
+# ==================================================
+# EXPLAINABLE IRIS CLASSIFIER
+# ==================================================
+
+# --------------------------------------------------
+# 1. ENVIRONMENT VARIABLES AND SECRETS
+# --------------------------------------------------
+
+.env
+.env.*
+!.env.example
+
+# Secret and credential files
+*secret*
+*secrets*
+*credential*
+*credentials*
+*password*
+*passwd*
+
+# Private keys and certificates
+*.pem
+*.key
+*.p12
+*.pfx
+*.crt
+*.cer
+
+# Streamlit secrets
+.streamlit/secrets.toml
+
+# --------------------------------------------------
+# 2. PYTHON VIRTUAL ENVIRONMENTS
+# --------------------------------------------------
+
+.venv/
+.venv*/
+venv/
+env/
+ENV/
+
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# --------------------------------------------------
+# 3. TESTING AND COVERAGE
+# --------------------------------------------------
+
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.tox/
+.nox/
+.coverage
+htmlcov/
+
+# --------------------------------------------------
+# 4. MACHINE LEARNING CACHE
+# --------------------------------------------------
+
+.cache/
+.cache/huggingface/
+.cache/torch/
+
+# --------------------------------------------------
+# 5. GENERATED MODEL ARTIFACTS
+# --------------------------------------------------
+
+# Keep small portfolio model artifacts by default.
+# Uncomment these if model files become large:
+# models/*.joblib
+# models/*.pkl
+# models/*.onnx
+
+# --------------------------------------------------
+# 6. GENERATED TEMPORARY OUTPUTS
+# --------------------------------------------------
+
+*.log
+*.tmp
+*.bak
+*.swp
+*.swo
+
+# --------------------------------------------------
+# 7. IDE AND OPERATING SYSTEM FILES
+# --------------------------------------------------
+
+.vscode/*
+!.vscode/extensions.json
+!.vscode/settings.json
+
+.idea/
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# --------------------------------------------------
+# 8. BUILD AND DISTRIBUTION FILES
+# --------------------------------------------------
+
+build/
+dist/
+*.egg-info/
+
+# --------------------------------------------------
+# 9. JUPYTER NOTEBOOK CHECKPOINTS
+# --------------------------------------------------
+
+.ipynb_checkpoints/
+
+# --------------------------------------------------
+# 10. OPTIONAL LOCAL DATA
+# --------------------------------------------------
+
+# Uncomment if you add private datasets:
+# data/private/
+# data/raw/private/

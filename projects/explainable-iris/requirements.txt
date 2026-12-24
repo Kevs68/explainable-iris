@@ -1,0 +1,28 @@
+# Core Data Science and Machine Learning
+numpy
+pandas
+scikit-learn
+joblib
+
+# Data Visualization
+matplotlib
+seaborn
+
+# Explainable AI
+shap
+lime
+
+# Web Application
+streamlit
+
+# Jupyter Notebook
+jupyter
+nbconvert
+
+# Automated Testing
+pytest
+
+
+
+
+
